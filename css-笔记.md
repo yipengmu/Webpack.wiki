@@ -8,7 +8,7 @@
 <img src="" alt="text" class="user-img"/>
  
 
-# 解决一个div下一个图片和一个文案的垂直 居中布局
+1. 解决一个div下一个图片和一个文案的垂直 居中布局
  ![image](http://024028.oss-cn-hangzhou-zmf.aliyuncs.com/uploads/wealth_release/yebprod/137c1485e5f6f9346772334484430390/image.png)
 <div>
 <img/ class="user-img">
